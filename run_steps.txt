@@ -1,0 +1,102 @@
+DRIVER DROWSINESS DETECTION SYSTEM
+Run Instructions (From Scratch)
+
+---
+
+1. Install Python
+
+* Download and install Python (version 3.10 or 3.11 recommended)
+* While installing, select "Add Python to PATH"
+
+---
+
+2. Open Project Folder
+
+* Open terminal (PowerShell / CMD)
+* Navigate to project directory:
+
+cd Driver-Drowsiness-Final
+
+---
+
+3. Create Virtual Environment
+
+* Run:
+
+python -m venv venv
+
+---
+
+4. Activate Virtual Environment
+
+For Windows PowerShell:
+.\venv\Scripts\Activate.ps1
+
+For CMD:
+venv\Scripts\activate
+
+---
+
+5. Install Required Libraries
+
+Run:
+
+pip install tensorflow==2.13.0 mediapipe==0.10.9 protobuf==3.20.3 numpy==1.24.3 scipy==1.11.4 opencv-python==4.8.0.76 scikit-learn
+
+---
+
+6. (Optional) Generate Dataset
+
+If dataset not available:
+
+* Place videos in:
+  dataset/raw_videos/
+
+* Run frame extraction:
+
+python src/extract_frames.py
+
+---
+
+7. Train Model
+
+Run:
+
+python src/train_model.py
+
+* This will create:
+  models/drowsiness_model.h5
+
+---
+
+8. Run Detection System
+
+Run:
+
+python src/detect.py
+
+---
+
+9. System Working
+
+* Webcam will open
+* System detects:
+
+  * Eye closure
+  * Yawning
+  * Head tilt
+* Displays:
+
+  * Status (Alert / Drowsy)
+  * Drowsiness Score
+* Alarm triggers when drowsiness detected
+
+---
+
+10. Exit
+
+* Press 'q' to close the application
+
+---
+
+## END OF FILE
