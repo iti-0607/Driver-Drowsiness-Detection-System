@@ -58,7 +58,7 @@ python src/extract_frames.py
 
 ---
 
-7. Train Model
+7. Train Model (optional)
 
 Run:
 
@@ -66,6 +66,11 @@ python src/train_model.py
 
 * This will create:
   models/drowsiness_model.h5
+
+Note :- 
+Pretrained model already included.
+Training step is optional.
+
 
 ---
 

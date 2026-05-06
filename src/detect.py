@@ -60,11 +60,11 @@ while True:
     if result.multi_face_landmarks:
         landmarks = result.multi_face_landmarks[0].landmark
 
-        mp.solutions.drawing_utils.draw_landmarks(
-    frame,
-    result.multi_face_landmarks[0],
-    mp_face.FACEMESH_TESSELATION
-    )
+    #     mp.solutions.drawing_utils.draw_landmarks(
+    # frame,
+    # result.multi_face_landmarks[0],
+    # mp_face.FACEMESH_TESSELATION
+    # )
 
         ear = calculate_ear(landmarks)
         mar = calculate_mar(landmarks)

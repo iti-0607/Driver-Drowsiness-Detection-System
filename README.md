@@ -361,7 +361,7 @@ pip install -r requirements.txt
 
 ---
 
-## 5️⃣ Train Model
+## 5️⃣ Train Model 
 
 ```bash
 python src/train_model.py
@@ -376,6 +376,10 @@ python src/detect.py
 ```
 
 ---
+
+## 📌 Note
+Pretrained model file is already included in the repository.
+Users can directly run the detection system without retraining.
 
 # 📁 Project Structure
 
